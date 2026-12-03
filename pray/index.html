@@ -71,6 +71,7 @@ blockquote cite{display:block;margin-top:8px;font:500 12px var(--mono);letter-sp
 footer{font-size:12.5px;color:var(--muted);line-height:1.5;border-top:1px solid var(--line);padding-top:18px;display:grid;gap:6px}
 footer a{color:var(--muted)}
 @media (max-width:400px){.facts{grid-template-columns:1fr}.globe{width:210px;right:-80px}}
+.sx{display:grid;gap:14px}.sx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:16px 12px}.sx-a{display:grid;gap:8px;justify-items:center;text-align:center;text-decoration:none;color:#fafafa;font:700 12px 'Geist Mono',ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}.sx-a img{width:100%;height:96px;object-fit:contain;display:block;transition:transform .15s}.sx-a:hover img{transform:rotate(-3deg) scale(1.04)}.sx-a:focus-visible{outline:3px solid #fafafa;outline-offset:4px}@media (prefers-reduced-motion:reduce){.sx-a img{transition:none}}
 </style>
 </head>
 <body>
@@ -117,6 +118,8 @@ footer a{color:var(--muted)}
     </div>
   </section>
 
+  <section class="sx" aria-label="Every way in"><h2>Every way in</h2><div class="sx-grid"><a class="sx-a" href="https://gardenchurch.managedmissions.com/Donations/Donate/107743" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/give-christmas.png" alt="" loading="lazy"><span>Give to the trip</span></a><a class="sx-a" href="https://garden-go.github.io/friends/team/"><img src="https://garden-go.github.io/friends/stickers/boarding-pass-christmas.png" alt="" loading="lazy"><span>Meet the team</span></a><a class="sx-a" href="https://gardenchurch.managedmissions.com/OurStory/6975/107743" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/here-as-in-heaven-christmas.png" alt="" loading="lazy"><span>Read our story</span></a><a class="sx-a" href="https://claude.ai/artifact/3MrNUZ1Mb9uKtYFnadokFc" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/north-africa-christmas.png" alt="" loading="lazy"><span>Grab the stickers</span></a></div></section>
+
   <footer>
     <div>Scripture quotations are from the ESV® Bible.</div>
     <div>Garden Church · Global Outreach</div>
@@ -125,7 +128,7 @@ footer a{color:var(--muted)}
 <script>
 /* A sticker link can name one teammate (?for=ava). Then the Give button opens that teammate's giving page. Unknown names fall back to the whole team. */
 (function(){
-  var PEOPLE={ava:["Ava","827617"],ruthie:["Ruthie","894551"],zach:["Zach","894550"],ethan:["Ethan","894549"]};
+  var PEOPLE={alan:["Alan","597541"],ava:["Ava","827617"],ruthie:["Ruthie","894551"],zach:["Zach","894550"],ethan:["Ethan","894549"]};
   var who=null;
   try{who=new URLSearchParams(location.search).get("for");}catch(e){}
   var p=who&&PEOPLE[who.toLowerCase()];
