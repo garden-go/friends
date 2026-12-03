@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Sticker Box · North Africa</title>
+<meta name="description" content="Christmas stickers for the Garden Church team in North Africa, January 13–22, 2027. Share one and help send the team.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Garden Global Outreach">
+<meta property="og:title" content="Christmas Sticker Box · North Africa"><meta property="og:description" content="Christmas stickers for the Garden Church team in North Africa, January 13–22, 2027. Share one and help send the team.">
+<meta property="og:url" content="https://garden-go.github.io/friends/stickers/christmas/"><meta property="og:image" content="https://garden-go.github.io/friends/cards/boarding-pass-christmas.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://garden-go.github.io/friends/cards/boarding-pass-christmas.png">
+<link rel="canonical" href="https://garden-go.github.io/friends/stickers/christmas/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Geist+Mono:wght@400;500;600&display=swap">
+<style>
+:root{
+  /* One visual world, by choice: the trip's charcoal and green. Layout: label, one-line header, link chooser, then an even grid of stickers. */
+  --ink:#121212; --panel:#1c1c1c; --line:#2e2e2e;
+  --white:#fafafa; --mute:#a3a3a3;
+  --green:#1d994c; --green-hi:#2bb561; --blue:#2447f9;
+  --display:"Archivo", "Arial Narrow", Impact, sans-serif;
+  --body:"Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--ink);color:var(--white)}
+body{font-family:var(--body);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 56px;display:flex;flex-direction:column;gap:26px}
+.lbl{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.lbl i{width:18px;height:18px;background:var(--blue);display:block;flex:none}
+h1{font-family:var(--display);font-stretch:62%;font-variation-settings:"wdth" 62;font-weight:900;text-transform:uppercase;line-height:.9;font-size:clamp(44px,13vw,104px);white-space:nowrap;letter-spacing:-.01em}
+.sub{font-family:var(--display);font-stretch:100%;font-weight:800;text-transform:uppercase;color:#e0344a;font-size:clamp(13px,3.6vw,22px);white-space:nowrap;margin-top:10px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.k{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-weight:700;font-size:15px;color:var(--white);background:transparent;border:2px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#0b0b0b}
+.linkrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.url{font-family:var(--mono);font-size:13px;color:var(--white);background:#0e0e0e;border:1px solid var(--line);border-radius:10px;padding:10px 12px;flex:1 1 260px;min-width:0;overflow-wrap:anywhere}
+textarea{font:inherit;font-size:15px;color:var(--white);background:#0e0e0e;border:1px solid var(--line);border-radius:10px;padding:12px;width:100%;min-height:92px;resize:vertical}
+.btn{font:inherit;font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.06em;border-radius:10px;padding:10px 14px;cursor:pointer;border:2px solid var(--green);background:transparent;color:var(--green-hi);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.btn.solid{background:var(--green);color:#0b0b0b}
+.btn:hover{border-color:var(--green-hi)}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--white);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:12px}
+.pic{appearance:none;border:0;background:transparent;cursor:copy;height:170px;display:flex;align-items:center;justify-content:center;padding:0;width:100%}
+.pic img{max-width:100%;max-height:170px;display:block}
+.name{font-weight:800;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.acts .btn{flex:1 1 auto;font-size:12px;padding:9px 10px}
+.sethead{grid-column:1/-1;font-family:var(--display);font-stretch:62%;font-variation-settings:"wdth" 62;font-weight:900;text-transform:uppercase;font-size:clamp(30px,8vw,56px);line-height:.95;white-space:nowrap;color:#d7263d;margin-top:14px}
+.note{color:var(--mute);font-size:14px;max-width:65ch}
+.note b{color:var(--white)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--white);color:#0b0b0b;font-weight:700;font-size:14px;padding:11px 16px;border-radius:999px;max-width:calc(100% - 32px);text-align:center;opacity:0;pointer-events:none;transition:opacity .15s}
+#toast.on{opacity:1}
+#stage{position:fixed;left:-9999px;top:0;width:600px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){#toast{transition:none}}
+.swap{display:inline-flex;margin-top:14px}
+.sx{display:grid;gap:14px}.sx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:16px 12px}.sx-a{display:grid;gap:8px;justify-items:center;text-align:center;text-decoration:none;color:#fafafa;font:700 12px 'Geist Mono',ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}.sx-a img{width:100%;height:96px;object-fit:contain;display:block;transition:transform .15s}.sx-a:hover img{transform:rotate(-3deg) scale(1.04)}.sx-a:focus-visible{outline:3px solid #fafafa;outline-offset:4px}@media (prefers-reduced-motion:reduce){.sx-a img{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="lbl"><i></i>Garden Global Outreach</div>
+    <h1>Christmas Box</h1>
+    <div class="sub">North Africa · Jan 13–22, 2027</div>
+    <a class="btn swap" href="https://garden-go.github.io/friends/stickers/">All the stickers →</a>
+  </header>
+
+  <section class="panel" aria-labelledby="who">
+    <div class="k" id="who">Whose page rides along</div>
+    <div class="chips" id="chips"></div>
+    <div class="linkrow">
+      <div class="url" id="url"></div>
+      <button class="btn" id="copylink" type="button">Copy link</button>
+      <a class="btn" id="openlink" target="_blank" rel="noopener">Open page</a>
+    </div>
+    <label class="k" for="msg">Words that go with it</label>
+    <textarea id="msg"></textarea>
+    <div class="linkrow"><button class="btn solid" id="copymsg" type="button">Copy words and link</button></div>
+  </section>
+
+  <section class="grid" id="grid" aria-label="Stickers"></section>
+
+  <section class="sx" aria-label="Every way in"><h2>Every way in</h2><div class="sx-grid"><a class="sx-a" href="https://garden-go.github.io/friends/pray/"><img src="https://garden-go.github.io/friends/stickers/pray-christmas.png" alt="" loading="lazy"><span>Pray with us</span></a><a class="sx-a" href="https://gardenchurch.managedmissions.com/Donations/Donate/107743" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/give-christmas.png" alt="" loading="lazy"><span>Give to the trip</span></a><a class="sx-a" href="https://garden-go.github.io/friends/team/"><img src="https://garden-go.github.io/friends/stickers/boarding-pass-christmas.png" alt="" loading="lazy"><span>Meet the team</span></a><a class="sx-a" href="https://gardenchurch.managedmissions.com/OurStory/6975/107743" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/here-as-in-heaven-christmas.png" alt="" loading="lazy"><span>Read our story</span></a></div></section>
+
+  <p class="note"><b>How it travels.</b> Pick a name, then tap <b>Copy for a text</b> on any sticker and paste it into Messages or WhatsApp. It shows up as a big picture of the sticker, and tapping it opens that person's page, or Meet the Team for Whole team (the Pray sticker opens the prayer page). <b>Copy for email</b> copies the sticker linked to the same page.</p>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="stage" contenteditable="true" aria-hidden="true"></div>
+
+<script>
+const MM = "https://gardenchurch.managedmissions.com/MyTrip/";
+const PEOPLE = [
+  {id:"team",   name:"Whole team", url:"https://garden-go.github.io/friends/team/"},
+  {id:"alan",   name:"Alan",   url:MM+"alanfreedman1"},
+  {id:"ava",    name:"Ava",    url:MM+"avafrontino1"},
+  {id:"ruthie", name:"Ruthie", url:MM+"ruthgawel1"},
+  {id:"zach",   name:"Zach",   url:MM+"zacharysutherland"},
+  {id:"ethan",  name:"Ethan",  url:MM+"ethanyamaguchi1"}
+];
+const STICKERS = [{"name": "Here As In Heaven", "set": "", "slug": "here-as-in-heaven-christmas", "src": "https://garden-go.github.io/friends/stickers/img/here-as-in-heaven-christmas.png"}, {"name": "Pray", "set": "", "slug": "pray-christmas", "src": "https://garden-go.github.io/friends/stickers/img/pray-christmas.png"}, {"name": "Give", "set": "", "slug": "give-christmas", "src": "https://garden-go.github.io/friends/stickers/img/give-christmas.png"}, {"name": "Boarding Pass", "set": "", "slug": "boarding-pass-christmas", "src": "https://garden-go.github.io/friends/stickers/img/boarding-pass-christmas.png"}];
+
+let who = PEOPLE[0], edited = false;
+const $ = id => document.getElementById(id);
+
+function words(){
+  return who.id==="team"
+    ? "Merry Christmas! A team from Garden Church is serving in North Africa, January 13–22, 2027. Would you pray with us? Tap the sticker to meet the team."
+    : "Merry Christmas! I'm serving in North Africa, January 13–22, 2027, with a team from Garden Church. Would you pray with us? Tap the sticker to see my page.";
+}
+function toast(t){const el=$("toast");el.textContent=t;el.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("on"),2600);}
+
+function pick(id, fromHash){
+  who = PEOPLE.find(p=>p.id===id) || PEOPLE[0];
+  document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed", String(c.dataset.id===who.id)));
+  $("url").textContent = who.url;
+  $("openlink").href = who.url;
+  if(!edited) $("msg").value = words();
+  try{localStorage.setItem("xmasbox-who", who.id);}catch(e){}
+  if(!fromHash){try{history.replaceState(null,"","#"+who.id);}catch(e){location.hash=who.id;}}
+}
+
+async function copyText(t){
+  try{await navigator.clipboard.writeText(t);return true;}catch(e){}
+  const s=$("stage");s.textContent=t;return selectCopy(s);
+}
+function selectCopy(node){
+  try{const r=document.createRange();r.selectNodeContents(node);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);const ok=document.execCommand("copy");sel.removeAllRanges();return ok;}catch(e){return false;}
+}
+function blobOf(s){return fetch(s.src).then(r=>r.blob()).then(b=>b.type==="image/png"?b:new Blob([b],{type:"image/png"}));}
+
+async function copySticker(s){
+  try{await navigator.clipboard.write([new ClipboardItem({"image/png":blobOf(s)})]);toast("Sticker copied. Paste it into your message.");return;}catch(e){}
+  const st=$("stage");st.innerHTML="";const im=new Image();im.src=s.src;im.alt=s.name;im.width=320;st.appendChild(im);
+  if(selectCopy(st)) toast("Sticker copied. Paste it into an email or a document.");
+  else toast("Press and hold the sticker, then choose Copy.");
+}
+const SHARE="https://garden-go.github.io/friends/s/";
+const SLUG={"Here As In Heaven":"here-as-in-heaven-christmas","Pray":"pray-christmas","Give":"give-christmas","Boarding Pass":"boarding-pass-christmas"};
+function shareUrl(s){return SHARE+who.id+"/"+SLUG[s.name]+"/";}
+/* For texts: words plus one sticker link. Messages and WhatsApp turn it into a big picture of the sticker; tapping it opens that person's page (Whole team: Meet the Team; Pray: the prayer page). */
+async function copyLinked(s){
+  const text=$("msg").value.trim()+"\n\n"+shareUrl(s);
+  if(await copyText(text)){toast("Copied for a text. Paste it, and the sticker shows up as a card people can tap.");return;}
+  toast("Copy was blocked here. Copy this link: "+shareUrl(s));
+}
+async function copyLinkedForEmail(s){
+  const text=$("msg").value.trim()+"\n"+who.url;
+  const st=$("stage");st.innerHTML="";
+  const a=document.createElement("a");a.href=who.url;const im=new Image();im.src=s.src;im.alt=s.name+" sticker";im.width=320;a.appendChild(im);
+  const p=document.createElement("p");p.textContent=text;
+  st.appendChild(a);st.appendChild(p);
+  try{
+    await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([st.innerHTML],{type:"text/html"}),"text/plain":new Blob([text],{type:"text/plain"})})]);
+    toast("Copied with its link. Paste it into an email or a message.");return;
+  }catch(e){}
+  if(selectCopy(st)) toast("Copied with its link. Paste it into an email or a message.");
+  else if(await copyText(text)) toast("Words and link copied. Press and hold the sticker to copy it too.");
+  else toast("Copy was blocked here. Press and hold the sticker, and copy the link above.");
+}
+async function saveSticker(s){
+  try{const b=await blobOf(s);const u=URL.createObjectURL(b);const a=document.createElement("a");a.href=u;a.download="GO North Africa - "+s.name+".png";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast("Saved.");}
+  catch(e){toast("Press and hold the sticker to save it.");}
+}
+
+function build(){
+  const chips=$("chips");
+  PEOPLE.forEach(p=>{const b=document.createElement("button");b.type="button";b.className="chip";b.dataset.id=p.id;b.textContent=p.name;b.addEventListener("click",()=>pick(p.id));chips.appendChild(b);});
+  const grid=$("grid");
+  let lastSet="";
+  STICKERS.forEach((s,i)=>{
+    if(s.set && s.set!==lastSet){const h=document.createElement("h2");h.className="sethead";h.textContent=s.set;grid.appendChild(h);lastSet=s.set;}
+    const card=document.createElement("article");card.className="card";
+    const pic=document.createElement("button");pic.type="button";pic.className="pic";pic.setAttribute("aria-label","Copy the "+s.name+" sticker");
+    const im=new Image();im.src=s.src;im.alt=s.name+" sticker";pic.appendChild(im);pic.addEventListener("click",()=>copySticker(s));
+    const nm=document.createElement("div");nm.className="name";nm.textContent=s.name;
+    const acts=document.createElement("div");acts.className="acts";
+    const b1=document.createElement("button");b1.type="button";b1.className="btn";b1.textContent="Copy sticker";b1.addEventListener("click",()=>copySticker(s));
+    const b2=document.createElement("button");b2.type="button";b2.className="btn solid";b2.textContent="Copy for a text";b2.addEventListener("click",()=>copyLinked(s));
+    const b4=document.createElement("button");b4.type="button";b4.className="btn";b4.textContent="Copy for email";b4.addEventListener("click",()=>copyLinkedForEmail(s));
+    const b3=document.createElement("button");b3.type="button";b3.className="btn save";b3.textContent="Save";b3.hidden=true;b3.addEventListener("click",()=>saveSticker(s));
+    acts.append(b1,b2,b4,b3);card.append(pic,nm,acts);grid.appendChild(card);
+  });
+  $("copylink").addEventListener("click",async()=>toast(await copyText(who.url)?"Link copied.":"Copy was blocked here. Select the link and copy it."));
+  $("copymsg").addEventListener("click",async()=>toast(await copyText($("msg").value.trim()+"\n"+who.url)?"Words and link copied.":"Copy was blocked here. Select the words and copy them."));
+  $("msg").addEventListener("input",()=>{edited=true;});
+  let start=(location.hash||"").slice(1);
+  if(!PEOPLE.some(p=>p.id===start)){try{start=localStorage.getItem("xmasbox-who")||"team";}catch(e){start="team";}}
+  pick(start,true);
+  addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(PEOPLE.some(p=>p.id===h)){edited=false;pick(h,true);}});
+  document.querySelectorAll(".save").forEach(b=>b.hidden=false);
+}
+build();
+</script>
+</body>
+</html>
