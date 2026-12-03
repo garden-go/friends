@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Meet the Team · North Africa</title>
+<meta name="description" content="The Garden Church team serving in North Africa, January 13–22, 2027: who we are and what each of us brings.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Garden Global Outreach">
+<meta property="og:title" content="Meet the team · North Africa">
+<meta property="og:description" content="January 13–22, 2027. Six of us, one week with the kids. Here is who we are.">
+<meta property="og:url" content="https://garden-go.github.io/friends/team/">
+<meta property="og:image" content="https://garden-go.github.io/friends/cards/globe.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://garden-go.github.io/friends/cards/globe.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;800&family=Geist+Mono:wght@500;800&display=swap" rel="stylesheet">
+<style>
+/* Same look as the friends and prayer pages: charcoal, Anton headline, green for roles and actions, globe to the right. Single theme by choice, to match the trip's look.
+   Each person is a trading-card: photo with a playful tag, roles as green chips, what they bring, their verse, a Working Genius slot, a link to their page. */
+:root{color-scheme:dark;--bg:#121212;--panel:#1a1b1a;--line:#2c2e2c;--ink:#FAFAFA;--muted:#A3A3A3;--green:#1D994C;--globe:#348448;--blue:#1F3BFF;
+  --display:'Anton','Arial Narrow',Impact,sans-serif;--body:'Archivo',Verdana,Arial,sans-serif;--mono:'Geist Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:920px;margin:0 auto;padding:28px max(5vw,20px,env(safe-area-inset-right,0px)) 56px max(5vw,20px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:48px}
+.label{display:flex;align-items:center;gap:12px;font:500 13px var(--mono);letter-spacing:.14em}
+.sq{width:18px;height:18px;background:var(--blue);flex:none}
+header{position:relative;display:flex;flex-direction:column;gap:18px;overflow:hidden;padding-bottom:4px}
+.globe{position:absolute;right:-90px;top:8px;width:270px;opacity:.55;pointer-events:none}
+.over{font:500 13px var(--mono);letter-spacing:.16em;color:var(--muted);margin-top:26px;position:relative}
+h1{font:400 clamp(54px,15.5vw,104px)/.95 var(--display);text-transform:uppercase;position:relative;text-wrap:balance}
+.when{font:800 clamp(19px,5.4vw,26px)/1.2 var(--body);color:var(--green);position:relative}
+.when::after{content:"";display:block;width:64px;height:3px;background:var(--green);margin-top:12px}
+.lede{max-width:36em;position:relative}
+h2{font:400 34px/1.05 var(--display);text-transform:uppercase}
+.sub{color:var(--muted);margin:6px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column}
+.pic{position:relative;aspect-ratio:4/5;background:#0c0c0c;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.mono{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 70% 30%,#1f3a27,#0f1410 70%)}
+.mono span{font:400 96px/1 var(--display);color:var(--green);letter-spacing:.02em}
+.tag{position:absolute;left:12px;bottom:12px;right:12px;width:max-content;max-width:calc(100% - 24px);background:var(--green);color:#0c0c0c;font:800 13px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:7px 10px;transform:rotate(-2deg);transform-origin:left bottom}
+.body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+h3{font:400 30px/1 var(--display);text-transform:uppercase}
+.ttl{font:800 13px var(--mono);letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-top:-4px}
+.roles{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.roles li{border:1.5px solid var(--green);color:var(--green);font:800 12.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:4px 8px}
+.brings{list-style:none;display:grid;gap:8px;font-size:16px;color:#e4e4e4}
+.brings li{padding-left:16px;position:relative}
+.brings li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--green)}
+blockquote{border-left:3px solid var(--green);padding:2px 0 2px 14px;color:#e9e9e9;font-size:16px;line-height:1.5}
+blockquote cite{display:block;margin-top:6px;font:500 12px var(--mono);letter-spacing:.12em;color:var(--muted);font-style:normal}
+.wired{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
+.wl{font:800 12px var(--mono);letter-spacing:.12em;color:var(--muted)}
+.wb{border:1.5px solid var(--globe);padding:8px 10px;display:grid;gap:2px}
+.wb b{font:800 13px var(--mono);letter-spacing:.06em;color:#cfe9d6;text-transform:uppercase}
+.wb span{font-size:15px;color:#e4e4e4;line-height:1.4}
+.wb.soon{border-style:dashed;border-color:#4a4d4a;height:34px}
+.wired em{font-style:normal;font-size:13px;color:var(--muted)}
+.btn{font:800 14px var(--mono);letter-spacing:.08em;color:var(--green);border:2px solid var(--green);padding:10px 16px;text-decoration:none;text-transform:uppercase;align-self:flex-start}
+.btn.fill{background:var(--green);color:#0c0c0c}
+.btn:hover{filter:brightness(1.15)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.way{border:1px solid var(--line);background:var(--panel);padding:18px;display:grid;gap:10px;align-content:start}
+.way b{font:800 15px var(--mono);letter-spacing:.1em;color:var(--green)}
+footer{font-size:12.5px;color:var(--muted);line-height:1.5;border-top:1px solid var(--line);padding-top:18px;display:grid;gap:6px}
+@media (max-width:400px){.globe{width:210px;right:-80px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="globe" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" aria-hidden="true"><path d="M165.3 235.2Q600 311.4 1034.7 235.2A567.5 567.5 0 0 1 1158.9 501.5Q600 535.5 41.1 501.5A567.5 567.5 0 0 1 165.3 235.2Z" fill="#348448" fill-opacity=".68"/><g fill="none" stroke="#348448" stroke-width="30" stroke-linecap="round"><circle cx="600" cy="600" r="567.5"/><line x1="600" y1="32.5" x2="600" y2="1167.5"/><ellipse cx="600" cy="600" rx="275.8" ry="567.5"/><line x1="32.5" y1="600" x2="1167.5" y2="600"/><path d="M118.7 299.3Q600 375.9 1081.3 299.3"/><path d="M118.7 900.7Q600 824.1 1081.3 900.7"/></g></svg>
+    <div class="label"><span class="sq"></span>GARDEN GLOBAL OUTREACH</div>
+    <div class="over">MEET THE TEAM</div>
+    <h1>Here as in heaven</h1>
+    <div class="when">North Africa · January 13–22, 2027</div>
+    <p class="lede">Six of us from Garden Church, one week with the children of families who are setting days apart to seek the Lord. Here is who we are, what we each carry, and the verse we are holding onto.</p>
+  </header>
+  <section><h2>Leading the way</h2><p class="sub">Spiritual covering, the plan, and the people.</p><div class="grid"><article class="card" id="alan">
+  <div class="pic"><img src="photos/alan.jpg" alt="Alan Freedman" width="400" height="500" loading="lazy"><span class="tag">The one with the duffel bags</span></div>
+  <div class="body">
+    <h3>Alan Freedman</h3><div class="ttl">Pastor of Global Outreach</div>
+    <ul class="roles"><li>Spiritual covering</li><li>Logistics</li><li>Security</li><li>Floats where needed</li></ul>
+    <ul class="brings"><li>Hosts like it matters: the first-night dinner, the worship night, the welcome.</li><li>Calm about hurdles. Aware of them, never afraid of them.</li></ul>
+    <blockquote>&ldquo;Your kingdom come, your will be done, on earth as it is in heaven.&rdquo;<cite>MATTHEW 6:10 (ESV)</cite></blockquote>
+    <div class="wired"><div class="wl">HOW HE'S WIRED</div><div class="wb"><b>Sees the whole board</b><span>Spots the path forward and plans a few moves ahead.</span></div><div class="wb"><b>Finishes what he starts</b><span>If he said it&#x27;s handled, it&#x27;s handled.</span></div><div class="wb"><b>Clears the way</b><span>Shows up with whatever the team needs to go further.</span></div></div>
+    
+  </div>
+</article><article class="card" id="genesis">
+  <div class="pic"><img src="photos/genesis.jpg" alt="Genesis Frontino" width="400" height="500" loading="lazy"><span class="tag">Writes the week the kids will remember</span></div>
+  <div class="body">
+    <h3>Genesis Frontino</h3>
+    <ul class="roles"><li>Spiritual covering</li><li>Children&#x27;s program lead</li></ul>
+    <ul class="brings"><li>Builds four days around one story: creation, the fall, redemption, new life.</li><li>Plans every detail, then holds it all with open hands.</li><li>Wants every child to know they were made on purpose.</li></ul>
+    <blockquote>&ldquo;I praise you, for I am fearfully and wonderfully made. Wonderful are your works; my soul knows it very well.&rdquo;<cite>PSALM 139:14 (ESV)</cite></blockquote>
+    <div class="wired"><div class="wl">HOW SHE'S WIRED</div><div class="wb"><b>Dreams up something new</b><span>Fresh ideas, shaped around what the kids actually need.</span></div><div class="wb"><b>Comes alongside</b><span>Loves to help and encourage, and bends the plan when it serves people.</span></div><div class="wb"><b>Lights the spark</b><span>Gets a room excited and has a good read on what will work.</span></div></div>
+    
+  </div>
+</article></div></section><section><h2>Older kids crew</h2><p class="sub">Games, discussions and the big questions with the older kids.</p><div class="grid"><article class="card" id="ethan">
+  <div class="pic"><img src="photos/ethan.jpg" alt="Ethan Yamaguchi" width="400" height="500" loading="lazy"><span class="tag">Has a verse ready before you finish the sentence</span></div>
+  <div class="body">
+    <h3>Ethan Yamaguchi</h3>
+    <ul class="roles"><li>Older kids crew</li></ul>
+    <ul class="brings"><li>Turns every conversation toward Scripture.</li><li>Knows how to make Jesus a friend to a four-year-old.</li></ul>
+    <blockquote>&ldquo;I have called you friends, for all that I have heard from my Father I have made known to you.&rdquo;<cite>JOHN 15:15 (ESV)</cite></blockquote>
+    <div class="wired"><div class="wl">HOW HE'S WIRED</div><div class="wb"><b>Sees what could be</b><span>Notices where a kid, a plan or a day could grow.</span></div><div class="wb"><b>Helps others go further</b><span>First to jump in and help, and to cheer you on while he does.</span></div><div class="wb"><b>Weighs it, then follows through</b><span>Has a good read on what will work, and stays with it.</span></div></div>
+    <a class="btn" href="https://gardenchurch.managedmissions.com/MyTrip/ethanyamaguchi1" target="_blank" rel="noopener">See Ethan's page</a>
+  </div>
+</article><article class="card" id="ruth">
+  <div class="pic"><img src="photos/ruth.jpg" alt="Ruth Gawel" width="400" height="500" loading="lazy"><span class="tag">Where the team goes, she goes</span></div>
+  <div class="body">
+    <h3>Ruth Gawel</h3>
+    <ul class="roles"><li>Older kids crew</li></ul>
+    <ul class="brings"><li>Among the first to finish the team&#x27;s storytelling training.</li><li>Ready for games, good questions and real talk with the older kids.</li></ul>
+    <blockquote>&ldquo;For where you go I will go, and where you lodge I will lodge. Your people shall be my people, and your God my God.&rdquo;<cite>RUTH 1:16 (ESV)</cite></blockquote>
+    <div class="wired"><div class="wl">HOW SHE'S WIRED</div><div class="wb"><b>Rallies the room</b><span>Brings the energy that gets everyone, kids included, ready to go.</span></div><div class="wb"><b>Lends a hand</b><span>Quick to help and cheer on whoever needs it.</span></div><div class="wb"><b>Good read, fresh ideas</b><span>Has a sense of what will work and is happy to try something new.</span></div></div>
+    <a class="btn" href="https://gardenchurch.managedmissions.com/MyTrip/ruthgawel1" target="_blank" rel="noopener">See Ruth's page</a>
+  </div>
+</article></div></section><section><h2>Little ones crew</h2><p class="sub">Simple words, said again and again, and a lot of books.</p><div class="grid"><article class="card" id="zach">
+  <div class="pic"><img src="photos/zach.jpg" alt="Zach Sutherland" width="400" height="500" loading="lazy"><span class="tag">All of it for the glory of God</span></div>
+  <div class="body">
+    <h3>Zach Sutherland</h3>
+    <ul class="roles"><li>Little ones crew</li></ul>
+    <ul class="brings"><li>Seeks to make the love of Jesus known through the way he cares for the little ones.</li><li>Praying the team serves with love, joy and humility.</li></ul>
+    <blockquote>&ldquo;So, whether you eat or drink, or whatever you do, do all to the glory of God.&rdquo;<cite>1 CORINTHIANS 10:31 (ESV)</cite></blockquote>
+    <div class="wired"><div class="wl">HOW HE'S WIRED</div><div class="wb"><b>Gets it across the line</b><span>Stays with a job until it&#x27;s done and done well.</span></div><div class="wb"><b>Good instincts</b><span>Has a quick, steady read on what will work and what won&#x27;t.</span></div><div class="wb"><b>Pitches in with fresh ideas</b><span>Happy to help a teammate and to try a new way.</span></div></div>
+    <a class="btn" href="https://gardenchurch.managedmissions.com/MyTrip/zacharysutherland" target="_blank" rel="noopener">See Zach's page</a>
+  </div>
+</article><article class="card" id="ava">
+  <div class="pic"><img src="photos/ava.jpg" alt="Ava Frontino" width="400" height="500" loading="lazy"><span class="tag">Joy on arrival</span></div>
+  <div class="body">
+    <h3>Ava Frontino</h3>
+    <ul class="roles"><li>Little ones crew</li></ul>
+    <ul class="brings"><li>Praying the kids meet Jesus in a way that tells them who they are.</li><li>Brings the energy the little ones will chase all week.</li></ul>
+    <blockquote>&ldquo;You make known to me the path of life; in your presence there is fullness of joy.&rdquo;<cite>PSALM 16:11 (ESV)</cite></blockquote>
+    <div class="wired"><div class="wl">HOW SHE'S WIRED</div><div class="wb soon"></div><div class="wb soon"></div><div class="wb soon"></div><em>Coming soon</em></div>
+    <a class="btn" href="https://gardenchurch.managedmissions.com/MyTrip/avafrontino1" target="_blank" rel="noopener">See Ava's page</a>
+  </div>
+</article></div></section>
+  <section>
+    <h2>Come with us</h2>
+    <p class="sub">Every prayer and every gift goes with the whole team.</p>
+    <div class="ways">
+      <div class="way"><b>PRAY</b><p>Nine ways to carry us, one line a day.</p><a class="btn fill" href="https://garden-go.github.io/friends/pray/">Pray with us</a></div>
+      <div class="way"><b>GIVE</b><p>Gifts go toward the whole team, so all of us can go.</p><a class="btn" href="https://gardenchurch.managedmissions.com/Donations/Donate/107743" target="_blank" rel="noopener">Give to the trip</a></div>
+      <div class="way"><b>FOLLOW THE STORY</b><p>Read what God is doing and why we are going.</p><a class="btn" href="https://gardenchurch.managedmissions.com/OurStory/6975/107743" target="_blank" rel="noopener">Read our story</a></div>
+    </div>
+  </section>
+  <footer>
+    <div>Scripture quotations are from the ESV® Bible.</div>
+    <div>Garden Church · Global Outreach</div>
+  </footer>
+</div>
+</body>
+</html>
