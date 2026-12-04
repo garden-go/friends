@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Friends in North Africa</title>
+<meta name="description" content="A friend who serves in North Africa is with our Garden family December 13–20. Here is where to find him, pray together and stay connected.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;800&family=Geist+Mono:wght@500;800&display=swap" rel="stylesheet">
 <style>
@@ -59,6 +60,16 @@ blockquote cite{display:block;margin-top:8px;font:500 12px var(--mono);letter-sp
 .btn.fill{background:var(--green);color:#0c0c0c}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .btn:hover{filter:brightness(1.15)}
+.week{display:grid;gap:12px;list-style:none}
+.day{border:1px solid var(--line);background:var(--panel);padding:16px 18px 18px;display:grid;grid-template-columns:86px 1fr;gap:4px 16px;align-items:start}
+.day .d{font:400 28px/1 var(--display);text-transform:uppercase;color:var(--green);grid-row:span 3}
+.day .d small{display:block;font:500 12px var(--mono);letter-spacing:.12em;color:var(--muted);margin-top:6px}
+.day .t{font:800 13px var(--mono);letter-spacing:.1em;color:var(--muted)}
+.day .e{font-weight:800;font-size:18px;line-height:1.3}
+.day .w{color:#dedede;font-size:16px}
+.where{margin-top:14px;font-size:15px;color:var(--muted)}
+.where a{color:var(--ink)}
+@media (max-width:400px){.day{grid-template-columns:1fr}.day .d{grid-row:auto}}
 footer{font-size:12.5px;color:var(--muted);line-height:1.5;border-top:1px solid var(--line);padding-top:18px;display:grid;gap:6px}
 footer a{color:var(--muted)}
 @media (max-width:400px){.facts{grid-template-columns:1fr}.globe{width:210px;right:-80px}}
@@ -71,16 +82,28 @@ footer a{color:var(--muted)}
     <div class="label"><span class="sq"></span>GARDEN GLOBAL OUTREACH</div>
     <div class="over">MEET</div>
     <h1>Our friends in North Africa</h1>
-    <div class="when">With us at Garden · Sunday, December 20</div>
-    <p class="lede">A friend who serves in North Africa is with our Garden family this Sunday. Come to the welcome table after either service. He would love to meet you.</p>
+    <div class="when">With us at Garden · December 13–20</div>
+    <p class="lede">A friend who serves in North Africa is with our Garden family from Sunday, December 13, through Sunday, December 20. He will be at the gatherings below. Come say hello, pray together, and hear what God is doing. He would love to meet you.</p>
+    <div class="btns" style="position:relative"><a class="btn fill" href="#week">Where to find him</a><a class="btn" href="#connect">Stay connected</a></div>
   </header>
+
+  <section id="week">
+    <h2>Where to find him this week</h2>
+    <ul class="week">
+      <li class="day"><span class="d">Wed<small>DEC 16</small></span><span class="t">6:30–8:00 AM</span><span class="e">Prayer Room</span><span class="w">Start the day in prayer with him. Come for a few minutes or stay the whole time.</span></li>
+      <li class="day"><span class="d">Thu<small>DEC 17</small></span><span class="t">6:30–7:30 AM</span><span class="e">Men's Bible Study</span><span class="w">Huntington Beach campus. Men, come and bring a friend.</span></li>
+      <li class="day"><span class="d">Thu<small>DEC 17</small></span><span class="t">6:00–8:30 PM</span><span class="e">Prayer Team Gathering</span><span class="w">Huntington Beach campus. An evening of prayer together.</span></li>
+      <li class="day"><span class="d">Sun<small>DEC 20</small></span><span class="t">After either service</span><span class="e">Welcome table</span><span class="w">His last Sunday with us. Find us at the welcome table, where we make introductions face to face.</span></li>
+    </ul>
+    <p class="where">Huntington Beach campus: 16450 Pacific Coast Hwy, Huntington Beach. <a href="https://maps.google.com/?q=16450+Pacific+Coast+Hwy+Unit+100+Huntington+Beach+CA+92649" target="_blank" rel="noopener">Open in Maps</a></p>
+  </section>
 
   <section>
     <h2>Three ways to step in</h2>
     <div class="ways">
-      <div class="way"><b>MEET</b><p>Find us at the welcome table after service. We make introductions face to face.</p></div>
+      <div class="way"><b>MEET</b><p>Come to any of the gatherings above, or find us at the welcome table on Sunday, December 20.</p></div>
       <div class="way"><b>PRAY</b><p>Pray with him before he flies home on Monday. A few minutes of prayer in person is a gift he carries back.</p></div>
-      <div class="way"><b>STAY CONNECTED</b><p>Ask for an invitation to a follow-up Zoom early in the new year, where you can hear more and ask your questions. Alan sends the details to you personally.</p></div>
+      <div class="way"><b>STAY CONNECTED</b><p>Add your name and we will invite you to a Zoom with our team while we are with our friends in North Africa in January. Hear how it is going and ask your questions.</p></div>
     </div>
   </section>
 
@@ -104,13 +127,14 @@ footer a{color:var(--muted)}
     <blockquote>“The harvest is plentiful, but the laborers are few; therefore pray earnestly to the Lord of the harvest to send out laborers into his harvest.”<cite>MATTHEW 9:37–38 (ESV)</cite></blockquote>
   </section>
 
-  <section>
-    <h2>Reach Alan</h2>
+  <section id="connect">
+    <h2>Stay connected</h2>
+    <p style="margin-bottom:16px;color:#dedede">Tap below to send Alan a short note with your name. He will add you to the list for the January Zoom with the team and send the details to you personally.</p>
     <div class="contact">
       <div><div class="who">Alan Freedman</div><div>Pastor of Global Outreach, Garden Church</div></div>
       <div class="addr" id="addr">alan@garden.church</div>
       <div class="btns">
-        <a class="btn fill" href="mailto:alan@garden.church?subject=Follow-up%20Zoom%20%C2%B7%20North%20Africa&body=Hi%20Alan%2C%20please%20send%20me%20an%20invitation%20to%20the%20follow-up%20Zoom.%20My%20name%20is%20">Request an invite</a>
+        <a class="btn fill" href="mailto:alan@garden.church?subject=Stay%20connected%20%C2%B7%20North%20Africa&amp;body=Hi%20Alan%2C%0A%0AI%27d%20love%20to%20stay%20connected%20with%20our%20friends%20in%20North%20Africa.%20Please%20add%20me%20to%20the%20list%20for%20the%20January%20Zoom%20with%20the%20team.%0A%0AName%3A%0APhone%20%28optional%29%3A%0AWhere%20we%20met%20this%20week%3A%0A">Add my name</a>
         <button class="btn" id="copy" type="button">Copy email</button>
       </div>
     </div>
