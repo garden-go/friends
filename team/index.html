@@ -80,16 +80,6 @@ footer{font-size:12.5px;color:var(--muted);line-height:1.5;border-top:1px solid 
 .next{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .kicker{font:800 14px var(--mono);letter-spacing:.14em;color:var(--green);text-transform:uppercase;border-top:1px solid var(--line);padding-top:22px;margin-bottom:-24px}
 @media (max-width:400px){.globe{width:210px;right:-80px}}
-.week{display:grid;gap:12px;list-style:none}
-.day{border:1px solid var(--line);background:var(--panel);padding:16px 18px 18px;display:grid;grid-template-columns:86px 1fr;gap:4px 16px;align-items:start}
-.day .d{font:400 28px/1 var(--display);text-transform:uppercase;color:var(--green);grid-row:span 3}
-.day .d small{display:block;font:500 12px var(--mono);letter-spacing:.12em;color:var(--muted);margin-top:6px}
-.day .t{font:800 13px var(--mono);letter-spacing:.1em;color:var(--muted)}
-.day .e{font-weight:800;font-size:18px;line-height:1.3}
-.day .w{color:#dedede;font-size:16px}
-.where{margin-top:14px;font-size:15px;color:var(--muted)}.where a{color:var(--ink)}
-#friend,#team{scroll-margin-top:16px}
-@media (max-width:400px){.day{grid-template-columns:1fr}.day .d{grid-row:auto}}
 </style>
 </head>
 <body>
@@ -97,25 +87,13 @@ footer{font-size:12.5px;color:var(--muted);line-height:1.5;border-top:1px solid 
   <header>
     <svg class="globe" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" aria-hidden="true"><path d="M165.3 235.2Q600 311.4 1034.7 235.2A567.5 567.5 0 0 1 1158.9 501.5Q600 535.5 41.1 501.5A567.5 567.5 0 0 1 165.3 235.2Z" fill="#348448" fill-opacity=".68"/><g fill="none" stroke="#348448" stroke-width="30" stroke-linecap="round"><circle cx="600" cy="600" r="567.5"/><line x1="600" y1="32.5" x2="600" y2="1167.5"/><ellipse cx="600" cy="600" rx="275.8" ry="567.5"/><line x1="32.5" y1="600" x2="1167.5" y2="600"/><path d="M118.7 299.3Q600 375.9 1081.3 299.3"/><path d="M118.7 900.7Q600 824.1 1081.3 900.7"/></g></svg>
     <div class="label"><span class="sq"></span>GARDEN GLOBAL OUTREACH</div>
-    <div class="over">MEET OUR FRIEND · MEET THE TEAM · PRAY WITH US</div>
+    <div class="over">MEET THE TEAM · PRAY WITH US</div>
     <h1>Here as in heaven</h1>
     <div class="when">North Africa · January 13–22, 2027</div>
-    <p class="lede">Six of us from Garden Church, one week with the children of families who are setting days apart to seek the Lord. Start by meeting our friend who serves there while he is here with us, then meet who we are, what we each carry, and how to pray.</p>
+    <p class="lede">Six of us from Garden Church, one week with the children of families who are setting days apart to seek the Lord. Meet who we are, what we each carry, and how to pray.</p>
   </header>
-  <p class="kicker" id="friend">Meet our friend · December 13–20</p>
-  <section aria-label="Our friend is here">
-    <h2>Our friend will be here. Here's how to find him.</h2>
-    <p class="sub">A friend who serves in North Africa is with our Garden family from Sunday, December 13, through Sunday, December 20. Come say hello, pray with him, and hear what God is doing.</p>
-    <ul class="week">
-      <li class="day"><span class="d">Wed<small>DEC 16</small></span><span class="t">6:30–8:00 AM</span><span class="e">Prayer Room</span><span class="w">Start the day in prayer with him. Come for a few minutes or stay the whole time.</span></li>
-      <li class="day"><span class="d">Thu<small>DEC 17</small></span><span class="t">6:30–7:30 AM</span><span class="e">Men's Bible Study</span><span class="w">Huntington Beach campus. Men, come and bring a friend.</span></li>
-      <li class="day"><span class="d">Fri<small>DEC 18</small></span><span class="t">6:30–9:30 PM</span><span class="e">Worship Night</span><span class="w">An evening of worship, prayer and encouragement with him in a home. Places are limited, so we reserve them as room allows, and Alan sends the address once your place is confirmed.</span><a class="btn fill" style="grid-column:2;justify-self:start;margin-top:8px" href="https://docs.google.com/forms/d/e/1FAIpQLSdfwv6IDPXfpZTjl5ipfZqKDbc92wE9Q_wKZu0pQjrVnDAxTg/viewform" target="_blank" rel="noopener">Reserve a place</a></li>
-      <li class="day"><span class="d">Sun<small>DEC 20</small></span><span class="t">After either service</span><span class="e">Welcome table · Costa Mesa campus</span><span class="w">His last Sunday with us. Find Alan at the welcome table at Garden Costa Mesa, and he will introduce you face to face.</span></li>
-    </ul>
-    <p class="where">Weekday gatherings are at the Huntington Beach campus: 16450 Pacific Coast Hwy, Huntington Beach. <a href="https://maps.google.com/?q=16450+Pacific+Coast+Hwy+Unit+100+Huntington+Beach+CA+92649" target="_blank" rel="noopener">Open in Maps</a></p>
-    <div class="next"><a class="btn" href="https://garden-go.github.io/friends/">More about our friends in North Africa</a><a class="btn" href="https://garden-go.github.io/friends/#connect">Join the January Zoom list</a></div>
-  </section>
-  <p class="kicker" id="team">Meet the team going in January</p>
+  <!-- Sticker links already shared open #friend, so that name stays and now lands on the team. -->
+  <p class="kicker" id="team"><span id="friend"></span>Meet the team going in January</p>
   <section><h2>Leading the way</h2><p class="sub">Spiritual covering, the plan, and the people.</p><div class="grid"><article class="card" id="alan">
   <div class="pic"><img src="photos/alan.jpg" alt="Alan Freedman" width="400" height="500" loading="lazy"><span class="tag">The one with the duffel bags</span></div>
   <div class="body">
@@ -192,18 +170,18 @@ footer{font-size:12.5px;color:var(--muted);line-height:1.5;border-top:1px solid 
       <li><b>One team</b>That our time together knits us as one team before we go.</li>
     </ul>
     <blockquote>“Let the children come to me; do not hinder them, for to such belongs the kingdom of God.”<cite>MARK 10:14 (ESV)</cite></blockquote>
-    <div class="next"><a class="btn fill" href="#friend">Meet our friend this week</a><a class="btn" href="https://garden-go.github.io/friends/pray/">Share the prayer list</a></div>
+    <div class="next"><a class="btn fill" href="https://gardenchurch.managedmissions.com/Donations/Donate/107743" target="_blank" rel="noopener">Give to the trip</a><a class="btn" href="https://garden-go.github.io/friends/pray/">Share the prayer list</a></div>
   </section>
   <section>
     <h2>Come with us</h2>
     <p class="sub">Every prayer and every gift goes with the whole team.</p>
     <div class="ways">
       <div class="way"><b>PRAY</b><p>The nine lines above on their own page, ready to send to a friend.</p><a class="btn fill" href="https://garden-go.github.io/friends/pray/">Share the prayer list</a></div>
-      <div class="way"><b>GIVE</b><p>Gifts go toward the whole team, so all of us can go.</p><a class="btn" href="https://gardenchurch.managedmissions.com/Donations/Donate/107743" target="_blank" rel="noopener">Give to the trip</a></div>
+      <div class="way"><b>GIVE</b><p>Gifts go toward the whole team, so all of us can go. We want the trip fully funded by Wednesday, January 6.</p><a class="btn" href="https://gardenchurch.managedmissions.com/Donations/Donate/107743" target="_blank" rel="noopener">Give to the trip</a></div>
       <div class="way"><b>FOLLOW THE STORY</b><p>Read what God is doing and why we are going.</p><a class="btn" href="https://gardenchurch.managedmissions.com/OurStory/6975/107743" target="_blank" rel="noopener">Read our story</a></div>
     </div>
   </section>
-  <section class="sx" aria-label="Every way in"><h2>Every way in</h2><div class="sx-grid"><a class="sx-a" href="https://garden-go.github.io/friends/pray/"><img src="https://garden-go.github.io/friends/stickers/pray-christmas.png" alt="" loading="lazy"><span>Pray with us</span></a><a class="sx-a" href="https://gardenchurch.managedmissions.com/Donations/Donate/107743" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/give-christmas.png" alt="" loading="lazy"><span>Give to the trip</span></a><a class="sx-a" href="https://gardenchurch.managedmissions.com/OurStory/6975/107743" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/boarding-pass-christmas.png" alt="" loading="lazy"><span>Read our story</span></a><a class="sx-a" href="https://garden-go.github.io/friends/stickers/" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/north-africa-christmas.png" alt="" loading="lazy"><span>Spread the word with our stickers</span></a></div></section>
+  <section class="sx" aria-label="Every way in"><h2>Every way in</h2><div class="sx-grid"><a class="sx-a" href="https://garden-go.github.io/friends/pray/"><img src="https://garden-go.github.io/friends/stickers/img/pray.png" alt="" loading="lazy"><span>Pray with us</span></a><a class="sx-a" href="https://gardenchurch.managedmissions.com/Donations/Donate/107743" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/img/give.png" alt="" loading="lazy"><span>Give to the trip</span></a><a class="sx-a" href="https://gardenchurch.managedmissions.com/OurStory/6975/107743" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/img/boarding-pass.png" alt="" loading="lazy"><span>Read our story</span></a><a class="sx-a" href="https://garden-go.github.io/friends/stickers/" target="_blank" rel="noopener"><img src="https://garden-go.github.io/friends/stickers/img/north-africa.png" alt="" loading="lazy"><span>Spread the word with our stickers</span></a></div></section>
   <footer>
     <div>Scripture quotations are from the ESV® Bible.</div>
     <div>Garden Church · Global Outreach</div>
